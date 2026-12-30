@@ -1,0 +1,15 @@
+*.exe
+*.pdb
+*.dll
+*.tmp
+*.user
+*.suo
+.vs/
+bin/
+obj/
+src/last-ui.txt
+src/latest.txt
+src/stress.txt
+src/ui-*/
+tests/isolated/
+tests/trial-*/
